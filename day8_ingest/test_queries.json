@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "query": "What fee do I pay if I cancel my appointment 2 hours before the slot?",
+    "expected_source": "carevoice_opd_policy.pdf",
+    "expected_keyword": "150"
+  },
+  {
+    "id": 2,
+    "query": "What happens if my video consultation call disconnects halfway?",
+    "expected_source": "carevoice_opd_policy.pdf",
+    "expected_keyword": "10 minutes"
+  },
+  {
+    "id": 3,
+    "query": "How many days is a free specialist follow-up consultation valid?",
+    "expected_source": "carevoice_opd_policy.pdf",
+    "expected_keyword": "7 calendar days"
+  },
+  {
+    "id": 4,
+    "query": "How fast must a biomedical engineer arrive when an ICU ventilator fails?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "15 minutes"
+  },
+  {
+    "id": 5,
+    "query": "What is the target resolution time for a Tier 2 MRI or autoclave outage?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "8 hours"
+  },
+  {
+    "id": 6,
+    "query": "What safety steps are required during an MRI helium quench?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "evacuate"
+  },
+  {
+    "id": 7,
+    "query": "How often do blood-bank refrigerators need sensor recalibration?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "6 months"
+  },
+  {
+    "id": 8,
+    "query": "How far in advance must I submit documents for planned cashless surgery?",
+    "expected_source": "hospital_billing_tpa_guide.pdf",
+    "expected_keyword": "48 hours"
+  },
+  {
+    "id": 9,
+    "query": "What is the daily room tariff for a Private Deluxe room?",
+    "expected_source": "hospital_billing_tpa_guide.pdf",
+    "expected_keyword": "7,500"
+  },
+  {
+    "id": 10,
+    "query": "Which surgical package amount qualifies for zero-cost EMI?",
+    "expected_source": "hospital_billing_tpa_guide.pdf",
+    "expected_keyword": "25,000"
+  }
+]
