@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "lang": "EN (Code)",
+    "query": "What should we do for ERR-BAT-09 on ZOLL-R3?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "SurePower"
+  },
+  {
+    "id": 2,
+    "lang": "EN (Code)",
+    "query": "TUTT-3870 error E-14 target repair time?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "8 hours"
+  },
+  {
+    "id": 3,
+    "lang": "EN (Code)",
+    "query": "What is Policy Code OPD-CXL-02 fee for canceling 2 hours early?",
+    "expected_source": "carevoice_opd_policy.pdf",
+    "expected_keyword": "150"
+  },
+  {
+    "id": 4,
+    "lang": "EN",
+    "query": "How should staff handle a helium alarm on the SIGNA-3T scanner?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "evacuate"
+  },
+  {
+    "id": 5,
+    "lang": "EN",
+    "query": "BBR-400 temperature rose above 8C, where do blood bags go?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "BBR-401"
+  },
+  {
+    "id": 6,
+    "lang": "EN",
+    "query": "Which surgical bill amount qualifies for zero-cost bank EMI?",
+    "expected_source": "hospital_billing_tpa_guide.pdf",
+    "expected_keyword": "25,000"
+  },
+  {
+    "id": 7,
+    "lang": "TA/EN",
+    "query": "PB-980 ventilator வேலை செய்யவில்லை என்றால் engineer எவ்வளவு நேரத்தில் வர வேண்டும்?",
+    "expected_source": "opspilot_equipment_sop.pdf",
+    "expected_keyword": "15 minutes"
+  },
+  {
+    "id": 8,
+    "lang": "TA/EN",
+    "query": "Appointment-ஐ 2 மணி நேரம் முன்னாடி cancel செய்தால் எவ்வளவு கட்டணம்?",
+    "expected_source": "carevoice_opd_policy.pdf",
+    "expected_keyword": "150"
+  },
+  {
+    "id": 9,
+    "lang": "TA/EN",
+    "query": "மருத்துவமனையில் Private Deluxe அறைக்கு ஒரு நாள் கட்டணம் எவ்வளவு?",
+    "expected_source": "hospital_billing_tpa_guide.pdf",
+    "expected_keyword": "7,500"
+  },
+  {
+    "id": 10,
+    "lang": "TA/EN",
+    "query": "திட்டமிட்ட cashless அறுவை சிகிச்சைக்கு எத்தனை மணி நேரம் முன்னாடி ஆவணங்களை சமர்ப்பிக்க வேண்டும்?",
+    "expected_source": "hospital_billing_tpa_guide.pdf",
+    "expected_keyword": "48 hours"
+  }
+]
