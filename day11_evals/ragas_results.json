@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "label": "Baseline",
+    "top_k": 5,
+    "min_context_score": -999.0,
+    "num_questions": 30,
+    "avg_contexts": 5.0,
+    "avg_prompt_tokens": 709.0,
+    "avg_latency_ms": 3432.9,
+    "scores": {
+      "faithfulness": 0.9361,
+      "answer_relevance": 0.8756,
+      "context_precision": 1.0
+    }
+  },
+  "improved": {
+    "label": "Fix Top3 Pruned",
+    "top_k": 3,
+    "min_context_score": 0.5,
+    "num_questions": 30,
+    "avg_contexts": 1.0,
+    "avg_prompt_tokens": 435.2,
+    "avg_latency_ms": 22744.1,
+    "scores": {
+      "faithfulness": 0.969,
+      "answer_relevance": 0.8785,
+      "context_precision": 1.0
+    }
+  }
+}
