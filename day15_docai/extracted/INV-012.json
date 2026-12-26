@@ -1,0 +1,48 @@
+{
+  "file": "INV-012.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-012",
+    "invoice_date": "2026-11-22",
+    "vendor_name": "Indus Hospital Linen Delhi",
+    "vendor_gstin": "07AALCI3030L1Z3",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "ICU Cotton Bedsheet Set",
+        "hsn_sac": "6302",
+        "quantity": 30.0,
+        "unit_price": 680.0,
+        "line_total": 20400.0
+      },
+      {
+        "description": "Patient Gown Reusable Blue",
+        "hsn_sac": "6211",
+        "quantity": 40.0,
+        "unit_price": 390.0,
+        "line_total": 15600.0
+      }
+    ],
+    "taxable_value": 36000.0,
+    "gst_rate_pct": 5.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1800.0,
+    "grand_total": 37800.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "inter_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}

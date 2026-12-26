@@ -1,0 +1,48 @@
+{
+  "file": "INV-010.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-010",
+    "invoice_date": "2026-11-18",
+    "vendor_name": "Zenith Anesthesia Tech Chennai",
+    "vendor_gstin": "33AAJCZ1010J1Z1",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "GE-Aisys CS2 Sevoflurane Vaporizer Se",
+        "hsn_sac": "9018",
+        "quantity": 2.0,
+        "unit_price": 6200.0,
+        "line_total": 12400.0
+      },
+      {
+        "description": "CO2 Soda Lime Absorbent Canister",
+        "hsn_sac": "3824",
+        "quantity": 8.0,
+        "unit_price": 1150.0,
+        "line_total": 9200.0
+      }
+    ],
+    "taxable_value": 21600.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2592.0,
+    "grand_total": 24192.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "inter_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}

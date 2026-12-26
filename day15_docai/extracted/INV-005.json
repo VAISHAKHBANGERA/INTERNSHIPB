@@ -1,0 +1,48 @@
+{
+  "file": "INV-005.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-005",
+    "invoice_date": "2026-11-09",
+    "vendor_name": "Nitte ColdChain Systems",
+    "vendor_gstin": "29AAECN5555E1Z5",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "BBR-400 Digital Temp Probe Recalibrat",
+        "hsn_sac": "9987",
+        "quantity": 2.0,
+        "unit_price": 3500.0,
+        "line_total": 7000.0
+      },
+      {
+        "description": "Blood Bank Chart Recorder Paper Roll",
+        "hsn_sac": "4823",
+        "quantity": 12.0,
+        "unit_price": 250.0,
+        "line_total": 3000.0
+      }
+    ],
+    "taxable_value": 10000.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 900.0,
+    "sgst": 900.0,
+    "igst": 0.0,
+    "grand_total": 11800.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "intra_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}

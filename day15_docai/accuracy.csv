@@ -1,0 +1,14 @@
+field,correct,total,accuracy_pct
+invoice_number,14,15,93.33
+invoice_date,14,15,93.33
+vendor_name,14,15,93.33
+vendor_gstin,14,15,93.33
+buyer_gstin,14,15,93.33
+taxable_value,14,15,93.33
+gst_rate_pct,14,15,93.33
+cgst,14,15,93.33
+sgst,14,15,93.33
+igst,14,15,93.33
+grand_total,14,15,93.33
+line_items_count,14,15,93.33
+OVERALL,168,180,93.33

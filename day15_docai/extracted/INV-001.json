@@ -1,0 +1,48 @@
+{
+  "file": "INV-001.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-001",
+    "invoice_date": "2026-11-02",
+    "vendor_name": "MedTech Supplies Bengaluru",
+    "vendor_gstin": "29AAACM1111A1Z1",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "PB-980 Ventilator Flow Sensor",
+        "hsn_sac": "9019",
+        "quantity": 2.0,
+        "unit_price": 4500.0,
+        "line_total": 9000.0
+      },
+      {
+        "description": "Disposable Breathing Circuit",
+        "hsn_sac": "9018",
+        "quantity": 10.0,
+        "unit_price": 650.0,
+        "line_total": 6500.0
+      }
+    ],
+    "taxable_value": 15500.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 930.0,
+    "sgst": 930.0,
+    "igst": 0.0,
+    "grand_total": 17360.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "intra_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "file": "INV-008.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-008",
+    "invoice_date": "2026-11-14",
+    "vendor_name": "Precision Imaging Pune",
+    "vendor_gstin": "27AAHCP8888H1Z8",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "GE SIGNA-3T Helium Vent Sensor AMC",
+        "hsn_sac": "9987",
+        "quantity": 1.0,
+        "unit_price": 24000.0,
+        "line_total": 24000.0
+      },
+      {
+        "description": "MRI-Safe Acoustic Earplugs Pack",
+        "hsn_sac": "3926",
+        "quantity": 10.0,
+        "unit_price": 450.0,
+        "line_total": 4500.0
+      }
+    ],
+    "taxable_value": 28500.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 5130.0,
+    "grand_total": 33630.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "inter_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}
