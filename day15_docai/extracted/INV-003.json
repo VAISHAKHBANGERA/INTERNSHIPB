@@ -1,0 +1,48 @@
+{
+  "file": "INV-003.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-003",
+    "invoice_date": "2026-11-05",
+    "vendor_name": "Cauvery Surgical Devices",
+    "vendor_gstin": "29AACCC3333C1Z3",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "Sterile Nitrile Surgical Gloves Box",
+        "hsn_sac": "4015",
+        "quantity": 20.0,
+        "unit_price": 420.0,
+        "line_total": 8400.0
+      },
+      {
+        "description": "3-Ply Surgical Face Masks Pack",
+        "hsn_sac": "6307",
+        "quantity": 30.0,
+        "unit_price": 180.0,
+        "line_total": 5400.0
+      }
+    ],
+    "taxable_value": 13800.0,
+    "gst_rate_pct": 5.0,
+    "cgst": 345.0,
+    "sgst": 345.0,
+    "igst": 0.0,
+    "grand_total": 14490.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "intra_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}

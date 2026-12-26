@@ -1,0 +1,48 @@
+{
+  "file": "INV-007.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-007",
+    "invoice_date": "2026-11-12",
+    "vendor_name": "Malnad Sterile Care",
+    "vendor_gstin": "29AAGCM7777G1Z7",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "TUTT-3870 Autoclave Door Gasket",
+        "hsn_sac": "4016",
+        "quantity": 2.0,
+        "unit_price": 4800.0,
+        "line_total": 9600.0
+      },
+      {
+        "description": "Steam Sterilization Indicator Tape",
+        "hsn_sac": "3822",
+        "quantity": 20.0,
+        "unit_price": 310.0,
+        "line_total": 6200.0
+      }
+    ],
+    "taxable_value": 15800.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 1422.0,
+    "sgst": 1422.0,
+    "igst": 0.0,
+    "grand_total": 18644.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "intra_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}

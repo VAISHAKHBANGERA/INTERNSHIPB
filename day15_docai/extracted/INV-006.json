@@ -1,0 +1,48 @@
+{
+  "file": "INV-006.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-006",
+    "invoice_date": "2026-11-11",
+    "vendor_name": "Deccan Pharma Logistics Hyderabad",
+    "vendor_gstin": "36AAFFD6666F1Z6",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "0.9% Normal Saline 500ml Case",
+        "hsn_sac": "3004",
+        "quantity": 25.0,
+        "unit_price": 480.0,
+        "line_total": 12000.0
+      },
+      {
+        "description": "IV Cannula 20G Sterile Box",
+        "hsn_sac": "9018",
+        "quantity": 15.0,
+        "unit_price": 640.0,
+        "line_total": 9600.0
+      }
+    ],
+    "taxable_value": 21600.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2592.0,
+    "grand_total": 24192.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": true,
+    "gst_state_rule_ok": true,
+    "grand_total_ok": true,
+    "supply_type": "inter_state",
+    "errors": [],
+    "model_confidence": 0.95,
+    "validation_score": 1.0,
+    "final_confidence": 0.98,
+    "needs_approval": false
+  }
+}

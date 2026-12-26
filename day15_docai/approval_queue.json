@@ -1,0 +1,50 @@
+[
+  {
+    "invoice_id": "INV-013",
+    "file": "INV-013.pdf",
+    "final_confidence": 0.55,
+    "model_confidence": 0.95,
+    "reasons": [
+      "GST math mismatch: 18.0% of 25000.00 = 4500.00, extracted total tax=4000.00",
+      "Intra-state split error: expected CGST=SGST=2250.00, got CGST=2000.00, SGST=2000.00"
+    ],
+    "extracted_summary": {
+      "vendor_name": "Shree Ganesh BioMed Mangalore",
+      "vendor_gstin": "29AAMCS4040M1Z4",
+      "taxable_value": 25000.0,
+      "cgst": 2000.0,
+      "sgst": 2000.0,
+      "igst": 0.0,
+      "grand_total": 29000.0
+    }
+  },
+  {
+    "invoice_id": "INV-014",
+    "file": "INV-014.pdf",
+    "final_confidence": 0.55,
+    "model_confidence": 0.95,
+    "reasons": [
+      "Inter-state (27->29) must charge IGST only, not CGST=1800.00 / SGST=1800.00",
+      "Inter-state IGST error: expected 3600.00, got 0.00"
+    ],
+    "extracted_summary": {
+      "vendor_name": "Western MedEquip Mumbai",
+      "vendor_gstin": "27AANCW5050N1Z5",
+      "taxable_value": 30000.0,
+      "cgst": 1800.0,
+      "sgst": 1800.0,
+      "igst": 0.0,
+      "grand_total": 33600.0
+    }
+  },
+  {
+    "invoice_id": "INV-015",
+    "file": "INV-015.pdf",
+    "final_confidence": 0.0,
+    "model_confidence": 0.0,
+    "reasons": [
+      "Scanned/handwritten image-only PDF has no extractable text layer. Route to human review or re-run with `--mode vision`."
+    ],
+    "extracted_summary": null
+  }
+]

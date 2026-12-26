@@ -1,0 +1,51 @@
+{
+  "file": "INV-013.pdf",
+  "extraction_method": "pymupdf_text+openai/gpt-oss-120b",
+  "extracted": {
+    "invoice_number": "INV-013",
+    "invoice_date": "2026-11-24",
+    "vendor_name": "Shree Ganesh BioMed Mangalore",
+    "vendor_gstin": "29AAMCS4040M1Z4",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "Patient Monitor SpO2 Finger Sensor",
+        "hsn_sac": "9018",
+        "quantity": 5.0,
+        "unit_price": 3000.0,
+        "line_total": 15000.0
+      },
+      {
+        "description": "ECG 5-Lead Reusable Cable Set",
+        "hsn_sac": "9018",
+        "quantity": 4.0,
+        "unit_price": 2500.0,
+        "line_total": 10000.0
+      }
+    ],
+    "taxable_value": 25000.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 2000.0,
+    "sgst": 2000.0,
+    "igst": 0.0,
+    "grand_total": 29000.0,
+    "model_confidence": 0.95
+  },
+  "validation": {
+    "line_totals_ok": true,
+    "subtotal_ok": true,
+    "gst_math_ok": false,
+    "gst_state_rule_ok": false,
+    "grand_total_ok": true,
+    "supply_type": "intra_state",
+    "errors": [
+      "GST math mismatch: 18.0% of 25000.00 = 4500.00, extracted total tax=4000.00",
+      "Intra-state split error: expected CGST=SGST=2250.00, got CGST=2000.00, SGST=2000.00"
+    ],
+    "model_confidence": 0.95,
+    "validation_score": 0.6,
+    "final_confidence": 0.55,
+    "needs_approval": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "file": "INV-015.pdf",
+  "extraction_method": "pymupdf_text_failed",
+  "extracted": null,
+  "validation": {
+    "final_confidence": 0.0,
+    "needs_approval": true,
+    "errors": [
+      "Scanned/handwritten image-only PDF has no extractable text layer. Route to human review or re-run with `--mode vision`."
+    ]
+  }
+}
