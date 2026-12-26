@@ -1,0 +1,467 @@
+{
+  "INV-001": {
+    "invoice_number": "INV-001",
+    "invoice_date": "2026-11-02",
+    "vendor_name": "MedTech Supplies Bengaluru",
+    "vendor_gstin": "29AAACM1111A1Z1",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "PB-980 Ventilator Flow Sensor",
+        "hsn_sac": "9019",
+        "quantity": 2.0,
+        "unit_price": 4500.0,
+        "line_total": 9000.0
+      },
+      {
+        "description": "Disposable Breathing Circuit",
+        "hsn_sac": "9018",
+        "quantity": 10.0,
+        "unit_price": 650.0,
+        "line_total": 6500.0
+      }
+    ],
+    "taxable_value": 15500.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 930.0,
+    "sgst": 930.0,
+    "igst": 0.0,
+    "grand_total": 17360.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-002": {
+    "invoice_number": "INV-002",
+    "invoice_date": "2026-11-04",
+    "vendor_name": "Apex Diagnostics Mumbai",
+    "vendor_gstin": "27AABCA2222B1Z2",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "Automated CBC Hematology Reagent Kit",
+        "hsn_sac": "3822",
+        "quantity": 5.0,
+        "unit_price": 3200.0,
+        "line_total": 16000.0
+      },
+      {
+        "description": "Glucose Strip Calibration Pack",
+        "hsn_sac": "3822",
+        "quantity": 4.0,
+        "unit_price": 1250.0,
+        "line_total": 5000.0
+      }
+    ],
+    "taxable_value": 21000.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 3780.0,
+    "grand_total": 24780.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-003": {
+    "invoice_number": "INV-003",
+    "invoice_date": "2026-11-05",
+    "vendor_name": "Cauvery Surgical Devices",
+    "vendor_gstin": "29AACCC3333C1Z3",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "Sterile Nitrile Surgical Gloves Box",
+        "hsn_sac": "4015",
+        "quantity": 20.0,
+        "unit_price": 420.0,
+        "line_total": 8400.0
+      },
+      {
+        "description": "3-Ply Surgical Face Masks Pack",
+        "hsn_sac": "6307",
+        "quantity": 30.0,
+        "unit_price": 180.0,
+        "line_total": 5400.0
+      }
+    ],
+    "taxable_value": 13800.0,
+    "gst_rate_pct": 5.0,
+    "cgst": 345.0,
+    "sgst": 345.0,
+    "igst": 0.0,
+    "grand_total": 14490.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-004": {
+    "invoice_number": "INV-004",
+    "invoice_date": "2026-11-07",
+    "vendor_name": "Southern BioMed Chennai",
+    "vendor_gstin": "33AADCS4444D1Z4",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "ZOLL-R3 SurePower Battery Pack",
+        "hsn_sac": "8507",
+        "quantity": 2.0,
+        "unit_price": 18500.0,
+        "line_total": 37000.0
+      },
+      {
+        "description": "Adult Defibrillator Pads Set",
+        "hsn_sac": "9018",
+        "quantity": 6.0,
+        "unit_price": 2200.0,
+        "line_total": 13200.0
+      }
+    ],
+    "taxable_value": 50200.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 9036.0,
+    "grand_total": 59236.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-005": {
+    "invoice_number": "INV-005",
+    "invoice_date": "2026-11-09",
+    "vendor_name": "Nitte ColdChain Systems",
+    "vendor_gstin": "29AAECN5555E1Z5",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "BBR-400 Digital Temp Probe Recalibration",
+        "hsn_sac": "9987",
+        "quantity": 2.0,
+        "unit_price": 3500.0,
+        "line_total": 7000.0
+      },
+      {
+        "description": "Blood Bank Chart Recorder Paper Roll",
+        "hsn_sac": "4823",
+        "quantity": 12.0,
+        "unit_price": 250.0,
+        "line_total": 3000.0
+      }
+    ],
+    "taxable_value": 10000.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 900.0,
+    "sgst": 900.0,
+    "igst": 0.0,
+    "grand_total": 11800.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-006": {
+    "invoice_number": "INV-006",
+    "invoice_date": "2026-11-11",
+    "vendor_name": "Deccan Pharma Logistics Hyderabad",
+    "vendor_gstin": "36AAFFD6666F1Z6",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "0.9% Normal Saline 500ml Case",
+        "hsn_sac": "3004",
+        "quantity": 25.0,
+        "unit_price": 480.0,
+        "line_total": 12000.0
+      },
+      {
+        "description": "IV Cannula 20G Sterile Box",
+        "hsn_sac": "9018",
+        "quantity": 15.0,
+        "unit_price": 640.0,
+        "line_total": 9600.0
+      }
+    ],
+    "taxable_value": 21600.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2592.0,
+    "grand_total": 24192.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-007": {
+    "invoice_number": "INV-007",
+    "invoice_date": "2026-11-12",
+    "vendor_name": "Malnad Sterile Care",
+    "vendor_gstin": "29AAGCM7777G1Z7",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "TUTT-3870 Autoclave Door Gasket",
+        "hsn_sac": "4016",
+        "quantity": 2.0,
+        "unit_price": 4800.0,
+        "line_total": 9600.0
+      },
+      {
+        "description": "Steam Sterilization Indicator Tape",
+        "hsn_sac": "3822",
+        "quantity": 20.0,
+        "unit_price": 310.0,
+        "line_total": 6200.0
+      }
+    ],
+    "taxable_value": 15800.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 1422.0,
+    "sgst": 1422.0,
+    "igst": 0.0,
+    "grand_total": 18644.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-008": {
+    "invoice_number": "INV-008",
+    "invoice_date": "2026-11-14",
+    "vendor_name": "Precision Imaging Pune",
+    "vendor_gstin": "27AAHCP8888H1Z8",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "GE SIGNA-3T Helium Vent Sensor AMC",
+        "hsn_sac": "9987",
+        "quantity": 1.0,
+        "unit_price": 24000.0,
+        "line_total": 24000.0
+      },
+      {
+        "description": "MRI-Safe Acoustic Earplugs Pack",
+        "hsn_sac": "3926",
+        "quantity": 10.0,
+        "unit_price": 450.0,
+        "line_total": 4500.0
+      }
+    ],
+    "taxable_value": 28500.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 5130.0,
+    "grand_total": 33630.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-009": {
+    "invoice_number": "INV-009",
+    "invoice_date": "2026-11-16",
+    "vendor_name": "Coastal Lab Consumables Udupi",
+    "vendor_gstin": "29AAICC9999I1Z9",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "EDTA Vacutainer Tubes Pack of 100",
+        "hsn_sac": "9018",
+        "quantity": 18.0,
+        "unit_price": 550.0,
+        "line_total": 9900.0
+      },
+      {
+        "description": "Alcohol Prep Swabs 70% Box",
+        "hsn_sac": "3005",
+        "quantity": 25.0,
+        "unit_price": 160.0,
+        "line_total": 4000.0
+      }
+    ],
+    "taxable_value": 13900.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 834.0,
+    "sgst": 834.0,
+    "igst": 0.0,
+    "grand_total": 15568.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-010": {
+    "invoice_number": "INV-010",
+    "invoice_date": "2026-11-18",
+    "vendor_name": "Zenith Anesthesia Tech Chennai",
+    "vendor_gstin": "33AAJCZ1010J1Z1",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "GE-Aisys CS2 Sevoflurane Vaporizer Seal",
+        "hsn_sac": "9018",
+        "quantity": 2.0,
+        "unit_price": 6200.0,
+        "line_total": 12400.0
+      },
+      {
+        "description": "CO2 Soda Lime Absorbent Canister",
+        "hsn_sac": "3824",
+        "quantity": 8.0,
+        "unit_price": 1150.0,
+        "line_total": 9200.0
+      }
+    ],
+    "taxable_value": 21600.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2592.0,
+    "grand_total": 24192.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-011": {
+    "invoice_number": "INV-011",
+    "invoice_date": "2026-11-20",
+    "vendor_name": "Karavali Infusion Care",
+    "vendor_gstin": "29AAKCK2020K1Z2",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "BBRAUN-SP5 Ultrasonic Sensor Cleaning Kit",
+        "hsn_sac": "3402",
+        "quantity": 5.0,
+        "unit_price": 1400.0,
+        "line_total": 7000.0
+      },
+      {
+        "description": "Precision Infusion Tubing Set",
+        "hsn_sac": "9018",
+        "quantity": 40.0,
+        "unit_price": 225.0,
+        "line_total": 9000.0
+      }
+    ],
+    "taxable_value": 16000.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 960.0,
+    "sgst": 960.0,
+    "igst": 0.0,
+    "grand_total": 17920.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-012": {
+    "invoice_number": "INV-012",
+    "invoice_date": "2026-11-22",
+    "vendor_name": "Indus Hospital Linen Delhi",
+    "vendor_gstin": "07AALCI3030L1Z3",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "ICU Cotton Bedsheet Set",
+        "hsn_sac": "6302",
+        "quantity": 30.0,
+        "unit_price": 680.0,
+        "line_total": 20400.0
+      },
+      {
+        "description": "Patient Gown Reusable Blue",
+        "hsn_sac": "6211",
+        "quantity": 40.0,
+        "unit_price": 390.0,
+        "line_total": 15600.0
+      }
+    ],
+    "taxable_value": 36000.0,
+    "gst_rate_pct": 5.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1800.0,
+    "grand_total": 37800.0,
+    "anomaly_tag": "clean"
+  },
+  "INV-013": {
+    "invoice_number": "INV-013",
+    "invoice_date": "2026-11-24",
+    "vendor_name": "Shree Ganesh BioMed Mangalore",
+    "vendor_gstin": "29AAMCS4040M1Z4",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "Patient Monitor SpO2 Finger Sensor",
+        "hsn_sac": "9018",
+        "quantity": 5.0,
+        "unit_price": 3000.0,
+        "line_total": 15000.0
+      },
+      {
+        "description": "ECG 5-Lead Reusable Cable Set",
+        "hsn_sac": "9018",
+        "quantity": 4.0,
+        "unit_price": 2500.0,
+        "line_total": 10000.0
+      }
+    ],
+    "taxable_value": 25000.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 2000.0,
+    "sgst": 2000.0,
+    "igst": 0.0,
+    "grand_total": 29000.0,
+    "anomaly_tag": "gst_math_error"
+  },
+  "INV-014": {
+    "invoice_number": "INV-014",
+    "invoice_date": "2026-11-26",
+    "vendor_name": "Western MedEquip Mumbai",
+    "vendor_gstin": "27AANCW5050N1Z5",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "ICU Bed Motorized Actuator Replacement",
+        "hsn_sac": "8412",
+        "quantity": 2.0,
+        "unit_price": 11000.0,
+        "line_total": 22000.0
+      },
+      {
+        "description": "Bedside Oxygen Flowmeter Unit",
+        "hsn_sac": "9019",
+        "quantity": 4.0,
+        "unit_price": 2000.0,
+        "line_total": 8000.0
+      }
+    ],
+    "taxable_value": 30000.0,
+    "gst_rate_pct": 12.0,
+    "cgst": 1800.0,
+    "sgst": 1800.0,
+    "igst": 0.0,
+    "grand_total": 33600.0,
+    "anomaly_tag": "interstate_wrong_tax_type"
+  },
+  "INV-015": {
+    "invoice_number": "INV-015",
+    "invoice_date": "2026-11-28",
+    "vendor_name": "Local Hardware & Ward Repair Udupi",
+    "vendor_gstin": "29AAOCL6060O1Z6",
+    "buyer_name": "CareVoice Hospitals Pvt Ltd",
+    "buyer_gstin": "29AABCC1234F1Z5",
+    "line_items": [
+      {
+        "description": "Emergency Ward Stretcher Wheel Repair",
+        "hsn_sac": "9987",
+        "quantity": 3.0,
+        "unit_price": 1200.0,
+        "line_total": 3600.0
+      },
+      {
+        "description": "Handwritten Urgent Gas Clamp Service",
+        "hsn_sac": "9987",
+        "quantity": 2.0,
+        "unit_price": 900.0,
+        "line_total": 1800.0
+      }
+    ],
+    "taxable_value": 5400.0,
+    "gst_rate_pct": 18.0,
+    "cgst": 486.0,
+    "sgst": 486.0,
+    "igst": 0.0,
+    "grand_total": 6372.0,
+    "anomaly_tag": "scanned_image_only"
+  }
+}
