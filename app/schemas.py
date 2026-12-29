@@ -1,3 +1,4 @@
+from typing import Literal
 from pydantic import BaseModel, Field
 
 
@@ -31,3 +32,19 @@ class AskResponse(BaseModel):
     latency_ms: float = Field(..., description="End-to-end RAG latency in milliseconds.")
     prompt_tokens: int = Field(..., description="LLM input tokens consumed.")
     completion_tokens: int = Field(..., description="LLM output tokens generated.")
+
+
+class FeedbackRequest(BaseModel):
+    message_id: str = Field(..., min_length=1, max_length=64)
+    question: str = Field(..., min_length=1, max_length=1000)
+    answer: str = Field(..., min_length=1, max_length=8000)
+    rating: Literal["up", "down"]
+    citations: list[str] = Field(default_factory=list)
+    comment: str | None = Field(default=None, max_length=500)
+
+
+class FeedbackResponse(BaseModel):
+    status: str = Field(..., examples=["saved"])
+    feedback_id: str
+    rating: Literal["up", "down"]
+    total_logged: int
