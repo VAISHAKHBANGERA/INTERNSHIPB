@@ -1,0 +1,17 @@
+.git
+.github
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+.env.*
+!.env.example
+frontend/node_modules
+frontend/.next
+frontend/.env.local
+docs/screenshots
+day21_voice/outputs
+*.mp3
+*.wav
+*.docx
