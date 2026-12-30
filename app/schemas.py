@@ -32,6 +32,7 @@ class AskResponse(BaseModel):
     latency_ms: float = Field(..., description="End-to-end RAG latency in milliseconds.")
     prompt_tokens: int = Field(..., description="LLM input tokens consumed.")
     completion_tokens: int = Field(..., description="LLM output tokens generated.")
+    cost_usd: float = Field(default=0.0, description="Estimated LLM cost for this request in USD.")
 
 
 class FeedbackRequest(BaseModel):

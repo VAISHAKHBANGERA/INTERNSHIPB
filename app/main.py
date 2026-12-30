@@ -17,6 +17,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse
 
 from app.auth import verify_api_key
+from app.cost import CostTracker, log_cost_to_langfuse
 from app.schemas import (
     AskRequest,
     AskResponse,
@@ -73,6 +74,7 @@ app = FastAPI(
     version="1.1.0",
     lifespan=lifespan,
 )
+cost_tracker = CostTracker()
 
 # Fix browser CORS errors for local Next.js dev server
 app.add_middleware(
@@ -188,6 +190,25 @@ async def ask(
             citations = extract_citations(result.answer, result.contexts, result.refused)
             citation_details = build_citation_details(citations, result.contexts)
 
+            req_cost = cost_tracker.calculate(result.prompt_tokens, result.completion_tokens)
+            cost_tracker.record(req_cost)
+            await asyncio.to_thread(
+                log_cost_to_langfuse,
+                result.masked_query,
+                result.answer,
+                req_cost,
+                result.latency_ms,
+                result.refused,
+            )
+            logger.info(
+                "ask_cost model=%s prompt_tok=%d comp_tok=%d cost_usd=%.6f cost_inr=%.4f",
+                req_cost.model,
+                req_cost.prompt_tokens,
+                req_cost.completion_tokens,
+                req_cost.total_cost_usd,
+                req_cost.total_cost_inr,
+            )
+
             # Stream words progressively over SSE while preserving full Langfuse tracing & PII masking
             tokens = re.findall(r"\S+\s*", result.answer)
             for token in tokens:
@@ -206,6 +227,7 @@ async def ask(
                     "latency_ms": round(result.latency_ms, 2),
                     "prompt_tokens": result.prompt_tokens,
                     "completion_tokens": result.completion_tokens,
+                    "cost_usd": req_cost.total_cost_usd,
                 },
             )
             yield _sse_event("done", {"ok": True})
@@ -230,6 +252,24 @@ async def ask(
         ) from exc
 
     citations = extract_citations(result.answer, result.contexts, result.refused)
+    req_cost = cost_tracker.calculate(result.prompt_tokens, result.completion_tokens)
+    cost_tracker.record(req_cost)
+    await asyncio.to_thread(
+        log_cost_to_langfuse,
+        result.masked_query,
+        result.answer,
+        req_cost,
+        result.latency_ms,
+        result.refused,
+    )
+    logger.info(
+        "ask_cost model=%s prompt_tok=%d comp_tok=%d cost_usd=%.6f cost_inr=%.4f",
+        req_cost.model,
+        req_cost.prompt_tokens,
+        req_cost.completion_tokens,
+        req_cost.total_cost_usd,
+        req_cost.total_cost_inr,
+    )
     return AskResponse(
         answer=result.answer,
         citations=citations,
@@ -239,6 +279,7 @@ async def ask(
         latency_ms=round(result.latency_ms, 2),
         prompt_tokens=result.prompt_tokens,
         completion_tokens=result.completion_tokens,
+        cost_usd=req_cost.total_cost_usd,
     )
 
 
@@ -303,3 +344,13 @@ async def list_feedback(log_path: Path = Depends(get_feedback_log_path)) -> dict
         return {"count": 0, "items": []}
     items = [json.loads(line) for line in log_path.read_text(encoding="utf-8").splitlines() if line.strip()]
     return {"count": len(items), "items": items}
+
+
+@app.get(
+    "/metrics/cost",
+    tags=["System"],
+    dependencies=[Depends(verify_api_key)],
+)
+async def get_cost_metrics() -> dict:
+    """Return cumulative and average cost per request for governance dashboards."""
+    return cost_tracker.summary()

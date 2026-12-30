@@ -141,3 +141,19 @@ def test_feedback_persists_thumbs_up_and_lists_entries(client: TestClient) -> No
     assert get_resp.status_code == 200
     assert get_resp.json()["count"] == 1
     assert get_resp.json()["items"][0]["rating"] == "up"
+
+
+def test_ask_logs_cost_and_metrics_endpoint_works(client: TestClient) -> None:
+    ask_resp = client.post(
+        "/ask",
+        json={"question": "What fee do I pay if I cancel 2 hours early?"},
+        headers={"X-API-Key": TEST_API_KEY},
+    )
+    assert ask_resp.status_code == 200
+    assert ask_resp.json()["cost_usd"] > 0
+
+    metrics = client.get("/metrics/cost", headers={"X-API-Key": TEST_API_KEY})
+    assert metrics.status_code == 200
+    body = metrics.json()
+    assert body["total_requests"] >= 1
+    assert body["total_cost_usd"] > 0
